@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 200px;
+    padding: 10px;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1 {
+    font-size: 16px;
+    text-align: center;
+    margin: 5px 0 10px;
+    color: #333;
+}
+
+.snooze-btn {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+.snooze-btn:hover {
+    background-color: #e8f0fe;
+    border-color: #4285f4;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.icon {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.text {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+    flex-grow: 1;
+}
+
+.subtext {
+    font-size: 11px;
+    color: #888;
+}
